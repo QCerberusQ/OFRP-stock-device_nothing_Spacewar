@@ -245,4 +245,4 @@ TW_LOAD_VENDOR_MODULES := "adsp_loader_dlkm.ko apr_dlkm.ko fts_tp.ko msm_drm.ko 
 # -----------------------------------------------------------------------------
 # Override System Properties
 # -----------------------------------------------------------------------------
-TW_OVERRIDE_SYSTEM_PROPS := "ro.build.date.utc;ro.build.product;ro.build.fingerprint=ro.system.build.fingerprint;ro.build.version.incremental;ro.product.device=ro.product.system.device;ro.product.model=ro.product.system.model;ro.product.name=ro.product.system.name"
+TW_OVERRIDE_SYSTEM_PROPS := "ro.build.date.utc;ro.build.fingerprint=ro.system.build.fingerprint;ro.build.version.incremental"
