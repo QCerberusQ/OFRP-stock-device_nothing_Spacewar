@@ -68,7 +68,7 @@ PRODUCT_PACKAGES += \
 # -----------------------------------------------------------------------------
 PRODUCT_PACKAGES += \
     android.system.keystore2 \
-	qcom_decrypt \
+    qcom_decrypt \
     qcom_decrypt_fbe
 
 # -----------------------------------------------------------------------------
